@@ -71,25 +71,27 @@ cd grape-disease-classifier
 # Install dependencies
 pip install -r requirements.txt
 
-# Download the pre-trained model (600MB)
+# Download the pre-trained model (589MB)
 python download_model.py
 
 # Run the application
 python app.py
 ```
 
-### Model Download Options
-The AI model (600MB) is too large for GitHub. Choose one option:
+> **📥 Model Download Required**: The AI model (589MB) is distributed via GitHub Releases to avoid repository bloat.
 
-**Option 1: Automatic Download**
+### Model Download Options
+
+**Option 1: Automatic Download (Recommended)**
 ```bash
 python download_model.py
 ```
 
 **Option 2: Manual Download**
-1. Download from: [Model Release](https://github.com/Sakthivel0408/grape-disease-classifier/releases)
-2. Save as: `models/best_grape_model.h5`
-3. Run: `python app.py`
+1. Go to: [Releases](https://github.com/Sakthivel0408/grape-disease-classifier/releases)
+2. Download: `best_grape_model.h5` 
+3. Save to: `models/best_grape_model.h5`
+4. Run: `python app.py`
 
 ### Alternative Setup (Virtual Environment)
 ```bash
