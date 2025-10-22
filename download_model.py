@@ -14,9 +14,9 @@ import requests
 from pathlib import Path
 
 # Model information
-MODEL_URL = "https://your-hosting-service.com/best_grape_model.h5"  # Update with actual URL
+MODEL_URL = "https://github.com/Sakthivel0408/grape-disease-classifier/releases/download/v1.0/best_grape_model.h5"
 MODEL_PATH = "models/best_grape_model.h5"
-MODEL_SIZE = "589.15MB"
+MODEL_SIZE = "600MB"
 MODEL_MD5 = "your_model_md5_hash"  # Add actual hash for verification
 
 def download_model():
