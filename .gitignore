@@ -123,12 +123,10 @@ dmypy.json
 .pyre/
 
 # Project specific - Large model files
-# Note: .h5 files are tracked with Git LFS
-# Uncomment below lines if NOT using Git LFS:
-# *.h5
-# *.hdf5
-# models/*.h5
-# models/*.hdf5
+*.h5
+*.hdf5
+models/*.h5
+models/*.hdf5
 data/
 datasets/
 *.zip
