@@ -60,6 +60,7 @@ Leaf Blight: 1,438 images (35.4%)
 ### Prerequisites
 - Python 3.8 or higher
 - pip package manager
+- Git LFS (for model files)
 
 ### Quick Setup
 ```bash
@@ -70,9 +71,25 @@ cd grape-disease-classifier
 # Install dependencies
 pip install -r requirements.txt
 
+# Download the pre-trained model (600MB)
+python download_model.py
+
 # Run the application
 python app.py
 ```
+
+### Model Download Options
+The AI model (600MB) is too large for GitHub. Choose one option:
+
+**Option 1: Automatic Download**
+```bash
+python download_model.py
+```
+
+**Option 2: Manual Download**
+1. Download from: [Model Release](https://github.com/Sakthivel0408/grape-disease-classifier/releases)
+2. Save as: `models/best_grape_model.h5`
+3. Run: `python app.py`
 
 ### Alternative Setup (Virtual Environment)
 ```bash
